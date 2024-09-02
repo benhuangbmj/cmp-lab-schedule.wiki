@@ -7,6 +7,7 @@
 ![time table](https://github.com/benhuangbmj/cmp-lab-schedule/blob/development/docs/img/schedule.PNG)
 5. Select the courses that you are confident to tutor.<br />
 ![courses](https://github.com/benhuangbmj/cmp-lab-schedule/blob/development/docs/img/courses.PNG)
-6. Review other profile info and picture.
+6. Review other profile info and picture. In particular, please upload a profile picture for the making of the ID card.
+![profile pic](https://github.com/benhuangbmj/cmp-lab-schedule/blob/development/docs/img/profilePic.PNG)
 7. Finally, click **Update** to save the change.<br />
 ![update](https://github.com/benhuangbmj/cmp-lab-schedule/blob/development/docs/img/update.PNG)
